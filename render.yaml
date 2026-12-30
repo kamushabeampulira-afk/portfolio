@@ -2,9 +2,9 @@
 # Deploy via Dashboard > New > Blueprint and select this repository.
 
 services:
-  # RAG chatbot API (matches the live Render service and frontend/config.js)
+  # RAG chatbot API (URL is https://portfolio-sti8.onrender.com)
   - type: web
-    name: portfolio-sti8
+    name: portfolio
     runtime: node
     plan: free
     rootDir: backend
