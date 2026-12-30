@@ -2,13 +2,13 @@
 # Deploy via Dashboard > New > Blueprint and select this repository.
 
 services:
-  # RAG chatbot API
+  # RAG chatbot API (matches the live Render service and frontend/config.js)
   - type: web
-    name: portfolio
+    name: portfolio-sti8
     runtime: node
     plan: free
     rootDir: backend
-    buildCommand: npm install
+    buildCommand: npm ci
     startCommand: npm start
     healthCheckPath: /api/health
     envVars:

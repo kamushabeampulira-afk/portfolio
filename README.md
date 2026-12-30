@@ -60,10 +60,10 @@ The repo includes a [`render.yaml`](./render.yaml) Blueprint that creates both t
 3. When prompted, fill in these secrets (they are **not** stored in the repo):
    - `PINECONE_API_KEY` — from [Pinecone](https://app.pinecone.io/)
    - `OPENROUTER_API_KEY` — from [OpenRouter](https://openrouter.ai/keys)
-4. Click **Apply**. Render creates:
-   - `portfolio-api` → `https://portfolio-api.onrender.com`
-   - `portfolio-frontend` → `https://portfolio-frontend.onrender.com`
-5. Verify the API is healthy at `https://portfolio-api.onrender.com/api/health` (expect `{"status":"ok"}`).
+4. Click **Apply**. The Blueprint syncs the existing services:
+   - `portfolio-sti8` → `https://portfolio-sti8.onrender.com` (chatbot API)
+   - `kamushabe-portfolio` → `https://kamushabe-portfolio.onrender.com` (website)
+5. Verify the API is healthy at `https://portfolio-sti8.onrender.com/api/health` (expect `{"status":"ok"}`).
 
 ### Populate the Pinecone index
 
